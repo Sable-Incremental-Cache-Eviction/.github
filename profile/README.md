@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sable-Incremental-Cache-Eviction/sable/main/assets/sable.png" alt="Sable: Incremental Cache Eviction" width="480"/>
-</p>
-
 <h1 align="center">Sable: Incremental Cache Eviction for Modern vSwitches</h1>
 
 When an OpenFlow rule changes, Open vSwitch (OVS) revalidates its whole megaflow cache to find the stale entries. ⚡ **Sable** instead builds a circuit per pipeline on Feldera's [DBSP](https://github.com/feldera/feldera) that processes only the changed rules and finds exactly the cache entries they invalidate.
