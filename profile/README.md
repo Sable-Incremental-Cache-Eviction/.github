@@ -1,6 +1,6 @@
 <h1 align="center">Sable: Incremental Cache Eviction for Modern vSwitches</h1>
 
-When an OpenFlow rule changes, Open vSwitch (OVS) revalidates its whole megaflow cache to find the stale entries. ⚡ **Sable** instead builds a circuit per pipeline on Feldera's [DBSP](https://github.com/feldera/feldera) that processes only the changed rules and finds exactly the cache entries they invalidate.
+When OpenFlow rules change, Open vSwitch (OVS) iteratively revalidates its entire megaflow cache to evict stale cache entries. ⚡ **Sable**, on the other hand, builds on Feldera's [DBSP](https://github.com/feldera/feldera) and maintains *incremental circuits* that process only the changed rules and directly evict exactly the invalidated cache entries, an order of magnitude faster.
 
 🚀 Explore Project Sable at [sable-vswitch.github.io](https://sable-vswitch.github.io).
 
@@ -8,10 +8,10 @@ When an OpenFlow rule changes, Open vSwitch (OVS) revalidates its whole megaflow
 
 | | Repository | What it holds |
 |---|---|---|
+| 🧪 | [**Sable-Artifact-NSDI27**](https://github.com/Sable-Incremental-Cache-Eviction/Sable-Artifact-NSDI27) | The NSDI '27 artifact that reproduces the end-to-end evaluation |
 | 🦀 | [**sable**](https://github.com/Sable-Incremental-Cache-Eviction/sable) | The Sable implementation in Rust, and the generators for its datasets and circuits |
 | 🗂️ | [**rulesets**](https://github.com/Sable-Incremental-Cache-Eviction/rulesets) | OpenFlow rulesets, traffic traces and pipeline configurations |
 | 📊 | [**ggplots**](https://github.com/Sable-Incremental-Cache-Eviction/ggplots) | Notebooks that turn the experiment logs into the paper's figures |
-| 🧪 | [**Sable-Artifact-NSDI27**](https://github.com/Sable-Incremental-Cache-Eviction/Sable-Artifact-NSDI27) | The NSDI '27 artifact that reproduces the end-to-end evaluation |
 | 🎛️ | [**ovs-orchestrator**](https://github.com/Sable-Incremental-Cache-Eviction/ovs-orchestrator) | The harness that measures OVS's revalidation time, the baseline |
 | 🔧 | [**ovs**](https://github.com/Sable-Incremental-Cache-Eviction/ovs) | Open vSwitch with logging of every revalidation round |
 
