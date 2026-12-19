@@ -1,8 +1,8 @@
 <h1 align="center">Sable: Incremental Cache Eviction for Modern vSwitches</h1>
 
-When OpenFlow rules change, Open vSwitch (OVS) iteratively revalidates its entire megaflow cache to evict stale cache entries. ⚡ **Sable**, on the other hand, builds on Feldera's [DBSP](https://github.com/feldera/feldera) and maintains *incremental circuits* that process only the changed rules and directly evict exactly the invalidated cache entries, an order of magnitude faster.
-
 🚀 Explore Project Sable at [sable-vswitch.github.io](https://sable-vswitch.github.io).
+
+When OpenFlow rules change, Open vSwitch (OVS) iteratively revalidates its entire megaflow cache to evict stale cache entries. ⚡ **Sable**, on the other hand, builds on Feldera's [DBSP](https://github.com/feldera/feldera) and maintains *incremental circuits* that process only the changed rules and directly evict exactly the invalidated cache entries, an order of magnitude faster.
 
 ## 📦 Repositories
 
