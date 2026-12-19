@@ -1,8 +1,8 @@
 <h1 align="center">Sable: Incremental Cache Eviction for Modern vSwitches</h1>
 
-🚀 Explore Project Sable at [sable-vswitch.github.io](https://sable-vswitch.github.io).
+<p align="center">🚀 Explore Project Sable at <a href="https://sable-vswitch.github.io">sable-vswitch.github.io</a>.</p>
 
-When OpenFlow rules change, Open vSwitch (OVS) iteratively revalidates its entire megaflow cache to evict stale cache entries. ⚡ **Sable**, on the other hand, builds on Feldera's [DBSP](https://github.com/feldera/feldera) and maintains *incremental circuits* that process only the changed rules and directly evict exactly the invalidated cache entries, an order of magnitude faster.
+Whenever Openflow rules change, virtual switches (vSwitches) such as Open vSwitch (OVS) must iteratively revalidate their entire megaflow cache to find the stale entries. ⚡ **Sable** instead builds on Feldera's [DBSP](https://github.com/feldera/feldera) to maintain *incremental circuits* that process only the changed rules and evict exactly the cache entries they invalidate, an order of magnitude faster.
 
 ## 📦 Repositories
 
@@ -10,7 +10,7 @@ When OpenFlow rules change, Open vSwitch (OVS) iteratively revalidates its entir
 |---|---|---|
 | 🧪 | [**Sable-Artifact-NSDI27**](https://github.com/Sable-Incremental-Cache-Eviction/Sable-Artifact-NSDI27) | The NSDI '27 artifact that reproduces the end-to-end evaluation |
 | 🦀 | [**sable**](https://github.com/Sable-Incremental-Cache-Eviction/sable) | The Sable implementation in Rust, and the generators for its datasets and circuits |
-| 🗂️ | [**rulesets**](https://github.com/Sable-Incremental-Cache-Eviction/rulesets) | OpenFlow rulesets, traffic traces and pipeline configurations |
+| 🗂️ | [**rulesets**](https://github.com/Sable-Incremental-Cache-Eviction/rulesets) | Openflow rulesets, traffic traces and pipeline configurations |
 | 📊 | [**ggplots**](https://github.com/Sable-Incremental-Cache-Eviction/ggplots) | Notebooks that turn the experiment logs into the paper's figures |
 | 🎛️ | [**ovs-orchestrator**](https://github.com/Sable-Incremental-Cache-Eviction/ovs-orchestrator) | The harness that measures OVS's revalidation time, the baseline |
 | 🔧 | [**ovs**](https://github.com/Sable-Incremental-Cache-Eviction/ovs) | Open vSwitch with logging of every revalidation round |
